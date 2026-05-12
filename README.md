@@ -64,7 +64,3 @@ DemoShop is an example web application implementing direct and card payments.
 * Bootstrap
 
 ***
-
-## Development Timeline Visualization
-### [Video:](https://youtu.be/3Vm7BcysBVc)
-[![](http://img.youtube.com/vi/3Vm7BcysBVc/hqdefault.jpg)](https://youtu.be/3Vm7BcysBVc)
